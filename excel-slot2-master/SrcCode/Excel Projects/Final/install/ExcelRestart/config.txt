@@ -1,0 +1,4 @@
+;!@Install@!UTF-8!
+Title="Excel v1.1.0.0"
+RunProgram="ExcelRestart.exe"
+;!@InstallEnd@!

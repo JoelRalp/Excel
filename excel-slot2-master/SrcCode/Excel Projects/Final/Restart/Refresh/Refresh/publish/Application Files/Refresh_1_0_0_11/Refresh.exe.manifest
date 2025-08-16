@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<asmv1:assembly xsi:schemaLocation="urn:schemas-microsoft-com:asm.v1 assembly.adaptive.xsd" manifestVersion="1.0" xmlns:asmv1="urn:schemas-microsoft-com:asm.v1" xmlns="urn:schemas-microsoft-com:asm.v2" xmlns:asmv2="urn:schemas-microsoft-com:asm.v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:co.v1="urn:schemas-microsoft-com:clickonce.v1" xmlns:asmv3="urn:schemas-microsoft-com:asm.v3" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" xmlns:co.v2="urn:schemas-microsoft-com:clickonce.v2">
+  <asmv1:assemblyIdentity name="Refresh.exe" version="1.0.0.11" publicKeyToken="2ef02cd954db0445" language="neutral" processorArchitecture="msil" type="win32" />
+  <application />
+  <entryPoint>
+    <assemblyIdentity name="Refresh" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
+    <commandLine file="Refresh.exe" parameters="" />
+  </entryPoint>
+  <trustInfo>
+    <security>
+      <applicationRequestMinimum>
+        <PermissionSet Unrestricted="true" ID="Custom" SameSite="site" />
+        <defaultAssemblyRequest permissionSetReference="Custom" />
+      </applicationRequestMinimum>
+      <requestedPrivileges xmlns="urn:schemas-microsoft-com:asm.v3">
+        <!--
+          UAC Manifest Options
+          If you want to change the Windows User Account Control level replace the 
+          requestedExecutionLevel node with one of the following.
+
+        <requestedExecutionLevel  level="asInvoker" uiAccess="false" />
+        <requestedExecutionLevel  level="requireAdministrator" uiAccess="false" />
+        <requestedExecutionLevel  level="highestAvailable" uiAccess="false" />
+
+         If you want to utilize File and Registry Virtualization for backward 
+         compatibility then delete the requestedExecutionLevel node.
+    -->
+        <requestedExecutionLevel level="asInvoker" uiAccess="false" />
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+  <dependency>
+    <dependentOS>
+      <osVersionInfo>
+        <os majorVersion="5" minorVersion="1" buildNumber="2600" servicePackMajor="0" />
+      </osVersionInfo>
+    </dependentOS>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="preRequisite" allowDelayedBinding="true">
+      <assemblyIdentity name="Microsoft.Windows.CommonLanguageRuntime" version="4.0.30319.0" />
+    </dependentAssembly>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="Refresh.exe" size="7680">
+      <assemblyIdentity name="Refresh" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
+      <hash>
+        <dsig:Transforms>
+          <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+        </dsig:Transforms>
+        <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+        <dsig:DigestValue>T3EzzHPi8juA4BxjUg3xP6CokxLUIvP31Gux18UpNpg=</dsig:DigestValue>
+      </hash>
+    </dependentAssembly>
+  </dependency>
+  <file name="Refresh.exe.config" size="187">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>xm4bo26HQ0LNVwz1vdPYtzhkpMnp2AI5i+f0b+OahTI=</dsig:DigestValue>
+    </hash>
+  </file>
+<publisherIdentity name="CN=AKINFOPARK-PC\AK INFOPARK" issuerKeyHash="5398cac5157601a760267a869574232ab07d0a2d" /><Signature Id="StrongNameSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha256" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" /><DigestValue>mCdCEnFYXqO+HGtT/Sbfcl+1xSXCmsLOWPJjeHKeGm4=</DigestValue></Reference></SignedInfo><SignatureValue>Pme3rfPAtBFDi6ZGrEuFhokeRjO/9c7FkifL+LDgi+ht5FkrCD73XKDoCluU4bzhHcprO+5SlD9piveVsWR8WNgTouDFLsqV6mfvJ4Zo/jnho8F+N9Acbxp5CYTWbIyazhtwHBFGQA/u8RaGKLIft8PUHGpVyxBqQ7/t7Er6JRw=</SignatureValue><KeyInfo Id="StrongNameKeyInfo"><KeyValue><RSAKeyValue><Modulus>utGuA0ucibRfJUkIR7Sq5lHfFBptFdfcvTckwsZi/N3bvge6TMhOFkPDQxZTB4t0WEfA7ZHl6XbBRKHHVGE9b1M1kSu5XUo2Vxi6DX7zzVuL3uc3SOnFGPysFSoIG3sjzsBhvwtigwQQyhaPKcKlCSRuFV3V8+mrU7kHCdw8PFE=</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><msrel:RelData xmlns:msrel="http://schemas.microsoft.com/windows/rel/2005/reldata"><r:license xmlns:r="urn:mpeg:mpeg21:2003:01-REL-R-NS" xmlns:as="http://schemas.microsoft.com/windows/pki/2005/Authenticode"><r:grant><as:ManifestInformation Hash="6e1a9e727863f258cec29ac225c5b55f72df26fd536b1cbea35e587112422798" Description="" Url=""><as:assemblyIdentity name="Refresh.exe" version="1.0.0.11" publicKeyToken="2ef02cd954db0445" language="neutral" processorArchitecture="msil" type="win32" /></as:ManifestInformation><as:SignedBy /><as:AuthenticodePublisher><as:X509SubjectName>CN=AKINFOPARK-PC\AK INFOPARK</as:X509SubjectName></as:AuthenticodePublisher></r:grant><r:issuer><Signature Id="AuthenticodeSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha256" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" /><DigestValue>/NfnwDt9xHo+D3xXTAnmaG8H5eQVT9oojQRHdz9hezo=</DigestValue></Reference></SignedInfo><SignatureValue>IqBd9O3qOwDzjyXY9fjAVtecpMuCOnHrboFz7CsOWFQGgIKn1CSHfmUkeXdsccOC1+AAFarqs0qcu2Q6JIiZPPZo8/kWgRyfz2vM4L5ixu/EHglfnwf5Ppcai8ejlAhOAJubnvcI0ugEUYMUKVk3Dbwf5GVlLVYmbxrVe9tT/Aw=</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>utGuA0ucibRfJUkIR7Sq5lHfFBptFdfcvTckwsZi/N3bvge6TMhOFkPDQxZTB4t0WEfA7ZHl6XbBRKHHVGE9b1M1kSu5XUo2Vxi6DX7zzVuL3uc3SOnFGPysFSoIG3sjzsBhvwtigwQQyhaPKcKlCSRuFV3V8+mrU7kHCdw8PFE=</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIB/TCCAWagAwIBAgIQOu+gqgpApYZL1YaWXcmMWDANBgkqhkiG9w0BAQsFADA9MTswOQYDVQQDHjIAQQBLAEkATgBGAE8AUABBAFIASwAtAFAAQwBcAEEASwAgAEkATgBGAE8AUABBAFIASzAeFw0xODEwMjMwOTIxMzJaFw0xOTEwMjMxNTIxMzJaMD0xOzA5BgNVBAMeMgBBAEsASQBOAEYATwBQAEEAUgBLAC0AUABDAFwAQQBLACAASQBOAEYATwBQAEEAUgBLMIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQC60a4DS5yJtF8lSQhHtKrmUd8UGm0V19y9NyTCxmL83du+B7pMyE4WQ8NDFlMHi3RYR8DtkeXpdsFEocdUYT1vUzWRK7ldSjZXGLoNfvPNW4ve5zdI6cUY/KwVKggbeyPOwGG/C2KDBBDKFo8pwqUJJG4VXdXz6atTuQcJ3Dw8UQIDAQABMA0GCSqGSIb3DQEBCwUAA4GBAJVl0AEdJbTP6gXblQmKV+4kKy7x6UldJ23tuuPRaXRkp7Y6VVEdKF0iNXfv7pAiRJjN8vgwo8vsAUNIwTvw2sWH9JRn1UZKLReqS9uY3e1Ddhyp8gwx1dvOM9hYeFQjwM6aJolRWQqUNjq1xiMJ1h6QSrrSqfjgeHZPsJOsmWlT</X509Certificate></X509Data></KeyInfo></Signature></r:issuer></r:license></msrel:RelData></KeyInfo></Signature></asmv1:assembly>
